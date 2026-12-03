@@ -1,4 +1,5 @@
 # Keerthana Sudhakaran portfolio
+Click here: https://github.com/kiths-bit/kiths-bit.github.io
 
 A responsive portfolio with a warm editorial look, subtle motion, and a live Kerala clock. Built as a static site with plain HTML, CSS, and JavaScript.
 
